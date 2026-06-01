@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Blog</title>
+</head>
+
+<body>
+    <header>
+        <h1>My Personal Blog</h1>
+        <hr>
+    </header>
+
+    <main>
+        <p>My name is Nneoma Amadi.</p>
+
+        <p>I want to be a rockstar.</p>
+
+        <button>Learn More About Me</button>
+    </main>
+</body>
+</html>
